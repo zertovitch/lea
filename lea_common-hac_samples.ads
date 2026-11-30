@@ -44,6 +44,7 @@ package LEA_Common.HAC_Samples is
       (Mathematics, +"three_lakes_s.adb",     +"Three lakes: ordinary differential equation system"),
       (Mathematics, +"triangles_overlap.adb", +"Triangles overlap (Rosetta Code)"),
       --
+      (Script,    +"dir.adb",         +"Directory iterators: display a list of files and subdirectories"),
       (Script,    +"directories.adb", +"Creates a few directories and then deletes them"),
       (Script,    +"embed_text.adb",  +"Embed a text within an Ada program"),
       (Script,    +"env.adb",         +"System's Environment Variables: Set & Get"),
@@ -53,6 +54,7 @@ package LEA_Common.HAC_Samples is
       (Script,    +"md2html.adb",     +"Markdown to HTML converter"),
       (Script,    +"pack_list.adb",   +"Turn a list of integers into a packed format"),
       (Script,    +"timing.adb",      +"Demo for types Time & Duration"),
+      (Script,    +"tree.adb",        +"Directory iterators: display a directory tree"),
       --
       (Tasking, +"tasks_01.adb", +"Simplest example of tasking"),
       (Tasking, +"tasks_02.adb", +"Example with passing of data between tasks"),
