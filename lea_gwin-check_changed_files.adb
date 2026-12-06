@@ -20,7 +20,7 @@ procedure LEA_GWin.Check_Changed_Files (main : in out LEA_GWin.MDI_Main.MDI_Main
 
   procedure Check_Time_Stamp (any_window : GWindows.Base.Pointer_To_Base_Window_Class) is
     use Ada.Calendar, GWindows.Base;
-    small_margin : constant := 0.1;  --  Avoid false positives where LEA wants to reload files saved by itself.
+    small_margin : constant := 0.4;  --  Avoid false positives where LEA wants to reload files saved by itself.
   begin
     if any_window /= null and then any_window.all in MDI_Child_Type'Class then
       declare

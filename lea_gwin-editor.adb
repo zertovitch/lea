@@ -1118,27 +1118,21 @@ package body LEA_GWin.Editor is
         end loop;
         --
         Editor.End_Undo_Action;
-        ml.Set_Column (
-          "Replaced all [" & find_str & "] by [" & repl_str & "] (" &
-          Trim (count'Wide_Image, Left) & " items)", 0,
-          large_message_width
-        );
-        Message_Box (
-          MDI_Child.mdi_root.search_box,
-          "Replace all",
-          "Replaced all (" &
-          Trim (count'Wide_Image, Left) &
-          ") occurrences of" & NL & NL &
-          "     [" & find_str & "]" & NL &
-          "        by" & NL &
-          "     [" & repl_str & "]." & NL & NL &
-          "Operation can be undone in one ""Undo"".");
+
+        ml.Set_Column
+          ("Replace all [" & find_str & "] by [" & repl_str &
+           "], done. Replaced " &
+           Trim (count'Wide_Image, Left) &
+           " items. ""Undo"" for reversing the whole replacement.", 0,
+           large_message_width);
+
         if MDI_Main.search_box.Visible then
           --  Without the following, some other application's window
           --  comes to the foreground (typically Explorer), a major annoyance!
           MDI_Main.Set_Foreground_Window;
           MDI_Main.search_box.Focus;
         end if;
+
     end case;
   end Search;
 
