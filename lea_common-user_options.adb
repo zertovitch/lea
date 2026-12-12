@@ -144,7 +144,7 @@ package body LEA_Common.User_options is
             when tree_portion =>
               R (opt.tree_portion'Wide_Image);
             when project_tree_portion =>
-              R (opt.tree_portion'Wide_Image);
+              R (opt.project_tree_portion'Wide_Image);
             when message_list_portion =>
               R (opt.message_list_portion'Wide_Image);
             when subprogram_tree_portion =>
